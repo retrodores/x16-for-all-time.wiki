@@ -10,3 +10,4 @@ The current public beta is **0.7.16**. It adds local ZIP imports to **Add PRG**.
 - [Emulators and profiles](Emulators-and-profiles) covers builds, presets, and CPU options.
 - [Troubleshooting](Troubleshooting) covers launch errors, downloads, and local settings.
 - [Build from source](Build-from-source) covers the Windows development build.
+- [Contributing](Contributing) describes the preferred AI agent workflow and the handoff information to read before editing.

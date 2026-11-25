@@ -5,4 +5,5 @@
 - [Emulators and profiles](Emulators-and-profiles)
 - [Troubleshooting](Troubleshooting)
 - [Build from source](Build-from-source)
+- [Contributing](Contributing)
 - [GitHub releases](https://github.com/retrodores/x16-for-all-time/releases)
